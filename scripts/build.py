@@ -22,7 +22,7 @@ PROJECTS = [
     ("phr", "PHR", "In development",
      ["Patient records for small clinics, with voice notes", "and scans read inside the browser."],
      ["Django", "React", "Docker"]),
-    ("tik-delivery", "Tik Delivery", "Prototype",
+    ("nexes-delivery", "Nexes Delivery", "Prototype",
      ["Orders, drivers and merchants' payments", "for a delivery company."],
      ["Bootstrap", "Arabic + English"]),
     ("nexes", "Nexes", "Live",
