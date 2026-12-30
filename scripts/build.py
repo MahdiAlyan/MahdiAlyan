@@ -12,7 +12,7 @@ THEMES = {
     "light": dict(card="#fbfaff", line="#ddd6f3", title="#1c1730", text="#5b5470",
                   tag="#efeafd", tagtext="#5b3fc4", accent="#6d4be0"),
 }
-STATUS = {"Live": ("#34d399", "#0e8a5f"), "In development": ("#fbbf24", "#a16207"),
+STATUS = {"Live": ("#34d399", "#0e8a5f"), "In development": ("#fbbf24", "#a16207"), "Prototype": ("#38bdf8", "#0369a1"),
           "Source code": ("#a78bfa", "#6d4be0")}
 
 PROJECTS = [
@@ -22,6 +22,9 @@ PROJECTS = [
     ("phr", "PHR", "In development",
      ["Patient records for small clinics, with voice notes", "and scans read inside the browser."],
      ["Django", "React", "Docker"]),
+    ("tik-delivery", "Tik Delivery", "Prototype",
+     ["Orders, drivers and merchants' payments", "for a delivery company."],
+     ["Bootstrap", "Arabic + English"]),
     ("nexes", "Nexes", "Live",
      ["The website of our studio, with a fluid", "WebGL opening and a blog."],
      ["Django", "WebGL"]),
