@@ -2,11 +2,9 @@
 
 ## About
 
-I'm a full-stack engineer in Lebanon and a co-founder of [Nexes](https://www.nexes-gen.com), a small software studio. I build business software for small companies: subscriptions and billing, clinics, shops.
+I'm a full-stack engineer in Lebanon and a co-founder of [Nexes](https://www.nexes-gen.com). I mostly work with Django and PostgreSQL, with React or Vue in front.
 
-- **Arabic and English**, with screens that work properly in both directions.
-- **Many businesses in one app**, each with its data kept apart in the database.
-- **Tested**, with checks that run on GitHub for every change to the main projects.
+Right now I'm building PHR, a patient records app for small clinics, and getishtirak, a billing system for dish and internet distributors.
 
 ## Stack
 
@@ -32,8 +30,8 @@ I'm a full-stack engineer in Lebanon and a co-founder of [Nexes](https://www.nex
 <a href="https://github.com/MahdiAlyan/CafeManager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-shop-dark.svg" /><img src="./assets/coffee-shop-light.svg" alt="Coffee shop API: sales, stock and daily profit. Source code." width="405" /></picture></a>
 </p>
 
-Most of my code is in private repositories. The contribution graph counts that work too.
+Most of my repositories are private.
 
 ## Contact
 
-Have something to build? [Write to us at Nexes](https://www.nexes-gen.com/#contact).
+[nexes-gen.com](https://www.nexes-gen.com/#contact)
