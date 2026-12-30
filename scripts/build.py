@@ -28,8 +28,8 @@ PROJECTS = [
     ("nexes", "Nexes", "Live",
      ["The website of our studio, with a fluid", "WebGL opening and a blog."],
      ["Django", "WebGL"]),
-    ("coffee-shop", "Coffee shop API", "Source code",
-     ["Sales, stock and daily profit for one owner,", "on several devices."],
+    ("daftar-cafe", "Daftar Cafe", "Source code",
+     ["Sales, stock and daily profit for a coffee shop", "with one owner, on several devices."],
      ["Django", "REST"]),
 ]
 

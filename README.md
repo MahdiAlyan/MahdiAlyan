@@ -27,7 +27,7 @@ Right now I'm building PHR, a patient records app for small clinics, and getisht
 <a href="https://getishtirak.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/getishtirak-dark.svg" /><img src="./assets/getishtirak-light.svg" alt="getishtirak: subscribers and monthly billing for dish and internet distributors. Live." width="405" /></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/phr-dark.svg" /><img src="./assets/phr-light.svg" alt="PHR: patient records for small clinics. In development." width="405" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nexes-delivery-dark.svg" /><img src="./assets/nexes-delivery-light.svg" alt="Nexes Delivery: orders, drivers and merchants' payments for a delivery company. Prototype." width="405" /></picture>
-<a href="https://github.com/MahdiAlyan/CafeManager"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-shop-dark.svg" /><img src="./assets/coffee-shop-light.svg" alt="Coffee shop API: sales, stock and daily profit. Source code." width="405" /></picture></a>
+<a href="https://github.com/MahdiAlyan/daftar-cafe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/daftar-cafe-dark.svg" /><img src="./assets/daftar-cafe-light.svg" alt="Daftar Cafe: sales, stock and daily profit for a coffee shop. Source code." width="405" /></picture></a>
 <a href="https://www.nexes-gen.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nexes-dark.svg" /><img src="./assets/nexes-light.svg" alt="Nexes: the website of our studio. Live." width="405" /></picture></a>
 </p>
 
