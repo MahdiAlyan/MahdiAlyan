@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="172" viewBox="0 0 405 172" role="img" aria-label="Coffee shop API: Sales, stock and daily profit for one owner, on several devices. Source code.">
+<rect x="1" y="1" width="403" height="162" rx="14" fill="#12101c" stroke="#2c2742"/>
+<text x="24" y="42" font-size="20" font-weight="700" fill="#f4f2fb" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Coffee shop API</text>
+<text x="381" y="40" text-anchor="end" font-size="12" font-weight="600" fill="#a78bfa" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">&#9679; Source code</text>
+<text x="24" y="72" font-size="14" fill="#a7a1bd" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Sales, stock and daily profit for one owner,</text>
+<text x="24" y="93" font-size="14" fill="#a7a1bd" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">on several devices.</text>
+<rect x="24" y="118" width="66" height="24" rx="12" fill="#1e1a30"/><text x="57.0" y="134.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9bdf7" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">Django</text><rect x="98" y="118" width="51" height="24" rx="12" fill="#1e1a30"/><text x="123.5" y="134.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9bdf7" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">REST</text>
+</svg>
